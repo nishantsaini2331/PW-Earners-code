@@ -16,18 +16,23 @@ const phones = [
 
 // Returns a new instance of Server.
 const server = http.createServer((req, res) => {
-  // console.log("HTTP Method" , req.method);
-  // console.log("HEADERS",req.headers);
+//   console.log("HTTP Method", req.method);
+//   console.log("HEADERS",req.headers);
   // console.log("url", req.url);
   // console.log(res);
 
-  let url = req.url;
+  let { url, method } = req;
 
   if (url === "/") {
     res.end("<h1>Welcome to ecommerce website</h1>");
-  } else if (url === "/shoes") {
+  } else if (url === "/shoes" && method === "GET") {
     res.setHeader("Content-type", "application/json");
     res.end(JSON.stringify(shoes));
+  } else if (url === "/shoes" && method === "POST") { 
+    req.on("data" , (chunks) => {
+     shoes.push(JSON.parse(chunks.toString()))
+    })
+    res.end("shoes added");
   } else if (url === "/phones") {
     res.setHeader("Content-type", "application/json");
     res.end(JSON.stringify(phones));
