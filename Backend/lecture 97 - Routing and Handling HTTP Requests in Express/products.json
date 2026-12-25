@@ -1,0 +1,142 @@
+[
+  {
+    "id": 1,
+    "category": "Electronics",
+    "name": "Wireless Bluetooth Headphones",
+    "price": 2499,
+    "rating": 4.5
+  },
+  {
+    "id": 2,
+    "category": "Electronics",
+    "name": "Smart Watch",
+    "price": 3999,
+    "rating": 4.3
+  },
+  {
+    "id": 3,
+    "category": "Electronics",
+    "name": "Wireless Mouse",
+    "price": 799,
+    "rating": 4.2
+  },
+  {
+    "id": 4,
+    "category": "Electronics",
+    "name": "USB-C Fast Charger",
+    "price": 599,
+    "rating": 4.6
+  },
+  {
+    "id": 5,
+    "category": "Electronics",
+    "name": "Portable Bluetooth Speaker",
+    "price": 1799,
+    "rating": 4.4
+  },
+  {
+    "id": 6,
+    "category": "Clothing",
+    "name": "Men's Casual T-Shirt",
+    "price": 499,
+    "rating": 4.1
+  },
+  {
+    "id": 7,
+    "category": "Clothing",
+    "name": "Women's Denim Jeans",
+    "price": 1299,
+    "rating": 4.5
+  },
+  {
+    "id": 8,
+    "category": "Clothing",
+    "name": "Men's Cotton Hoodie",
+    "price": 999,
+    "rating": 4.3
+  },
+  {
+    "id": 9,
+    "category": "Clothing",
+    "name": "Women's Summer Dress",
+    "price": 1499,
+    "rating": 4.6
+  },
+  {
+    "id": 10,
+    "category": "Clothing",
+    "name": "Running Sports Shoes",
+    "price": 2199,
+    "rating": 4.7
+  },
+  {
+    "id": 11,
+    "category": "Home & Kitchen",
+    "name": "Electric Coffee Maker",
+    "price": 2499,
+    "rating": 4.4
+  },
+  {
+    "id": 12,
+    "category": "Home & Kitchen",
+    "name": "Non-Stick Frying Pan",
+    "price": 899,
+    "rating": 4.2
+  },
+  {
+    "id": 13,
+    "category": "Home & Kitchen",
+    "name": "Stainless Steel Water Bottle",
+    "price": 499,
+    "rating": 4.5
+  },
+  {
+    "id": 14,
+    "category": "Home & Kitchen",
+    "name": "LED Table Lamp",
+    "price": 1199,
+    "rating": 4.3
+  },
+  {
+    "id": 15,
+    "category": "Home & Kitchen",
+    "name": "Digital Kitchen Scale",
+    "price": 699,
+    "rating": 4.1
+  },
+  {
+    "id": 16,
+    "category": "Beauty",
+    "name": "Vitamin C Face Serum",
+    "price": 599,
+    "rating": 4.4
+  },
+  {
+    "id": 17,
+    "category": "Beauty",
+    "name": "Moisturizing Face Cream",
+    "price": 399,
+    "rating": 4.2
+  },
+  {
+    "id": 18,
+    "category": "Beauty",
+    "name": "Herbal Shampoo",
+    "price": 299,
+    "rating": 4.0
+  },
+  {
+    "id": 19,
+    "category": "Accessories",
+    "name": "Leather Wallet",
+    "price": 799,
+    "rating": 4.5
+  },
+  {
+    "id": 20,
+    "category": "Accessories",
+    "name": "Classic Analog Watch",
+    "price": 1899,
+    "rating": 4.6
+  }
+]
