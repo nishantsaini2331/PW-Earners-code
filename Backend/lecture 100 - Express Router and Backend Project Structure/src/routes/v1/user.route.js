@@ -1,6 +1,6 @@
 import express, { Router } from "express";
-// import { UserController  } from "../../controllers/index.js";
-import * as UserController from "../../controllers/user.controller.js"
+import { UserController   } from "../../controllers/index.js";
+// import * as UserController from "../../controllers/user.controller.js"
 
 // const router = express.Router()
 const userRoute = Router();

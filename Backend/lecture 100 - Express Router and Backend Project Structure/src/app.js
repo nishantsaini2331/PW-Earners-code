@@ -1,8 +1,9 @@
+import env from "./config/env.js"
 import express from "express"; 
 import router from "./routes/index.js";
 
 const app = express();
-const PORT = 4000;
+const PORT =  env.PORT;
 
 app.get("/", (req, res) => {
   res.send("ok");
